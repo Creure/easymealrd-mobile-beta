@@ -1,0 +1,44 @@
+# Node and Vite
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Local editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Android local SDK path, build outputs and generated web/plugin assets
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/src/main/assets/cordova.js
+android/app/src/main/assets/cordova_plugins.js
+android/app/src/main/assets/native-bridge.js
+
+# Android signing keys and machine-specific files
+*.jks
+*.keystore
+android/key.properties
+android/app/google-services.json
+
+# iOS generated artifacts and local signing settings (when ios/ is added)
+ios/App/Pods/
+ios/App/build/
+ios/DerivedData/
+*.mobileprovision
+*.p12
+*.xcuserstate
+xcuserdata/
+
+# Environment files may contain credentials
+.env
+.env.*
+!.env.example

@@ -1,0 +1,1632 @@
+{
+  "page": {
+    "sections": [
+      {
+        "id": "hero",
+        "type": "hero"
+      },
+      {
+        "id": "gallery",
+        "type": "gallery",
+        "images": [
+          {
+            "alt": "Salmon",
+            "src": "/api/public/menu-image?p=menu%2F1792490578867-6e2cc1b7.jpg"
+          },
+          {
+            "alt": "",
+            "src": "/__l5e/assets-v1/19e8ae96-9f4f-4ee6-a3d1-c95fd3b2ccb1/menu-beef-bowl.png"
+          },
+          {
+            "alt": "",
+            "src": "/__l5e/assets-v1/2199b340-e710-4ab0-9d94-ef28accf9497/menu-stuffed-loin.jpeg"
+          },
+          {
+            "alt": "",
+            "src": "/__l5e/assets-v1/9d6635e7-1f4f-4002-b61a-ba789fa869a9/menu-stuffed-peppers.png"
+          },
+          {
+            "alt": "",
+            "src": "/__l5e/assets-v1/45bc884c-0a55-4839-b326-8c8ce2aff8a1/menu-beef-mushroom.jpeg"
+          },
+          {
+            "alt": "jason-leung-AUAuEgUxg5Q-unsplash",
+            "src": "/api/public/menu-image?p=menu%2F1792490612264-e57faccf.jpg"
+          },
+          {
+            "alt": "",
+            "src": "/__l5e/assets-v1/ec1ad908-00b8-40a0-97e6-8dae67c25d92/menu-lasagna.jpg"
+          },
+          {
+            "alt": "charlesdeluvio-PqsImnjuElM-unsplash",
+            "src": "/api/public/menu-image?p=menu%2F1792490641592-f9823dff.jpg"
+          },
+          {
+            "alt": "",
+            "src": "/__l5e/assets-v1/81ebcbae-03e1-401f-b036-10b3562573d3/menu-gourmet-baked.webp"
+          },
+          {
+            "alt": "Imagen de ChatGPT 9 oct 2026, 03_51_52 p.m.",
+            "src": "/api/public/menu-image?p=menu%2F1792490645436-09b83f88.jpg"
+          }
+        ]
+      },
+      {
+        "id": "order",
+        "type": "order"
+      },
+      {
+        "id": "pdl95p47",
+        "type": "text"
+      },
+      {
+        "id": "7ivdvduw",
+        "type": "image"
+      }
+    ],
+    "platesTitle": "",
+    "combinations": {
+      "cards": {
+        "10": {
+          "title": "10 Bowls: 5 Almuerzo y 5 cenas de la semana"
+        },
+        "20": {
+          "title": "20 Bowls: Almuerzos y cenas para dos, "
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "key": "Pollo a la mostaza",
+      "name": "Pollo a la mostaza",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "",
+      "variants": [
+        {
+          "id": "V-b9af563e-0e18-4632-b21a-8d1a32c1fef2-0",
+          "side": "Arroz blanco",
+          "available": 15
+        },
+        {
+          "id": "V-b9af563e-0e18-4632-b21a-8d1a32c1fef2-1",
+          "side": "Puré de batata",
+          "available": 5
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/gallery-5.jpg",
+      "order": 0
+    },
+    {
+      "key": "Orange Citrus Salmon",
+      "name": "Orange Citrus Salmon",
+      "price": 699.15,
+      "sides": true,
+      "fixedSide": "Puré de yuca",
+      "variants": [
+        {
+          "id": "V-94d6fa9f-f396-4d83-b36c-4d626186c9d5-1",
+          "side": "Puré de yuca",
+          "available": 3
+        }
+      ],
+      "promoStock": false,
+      "description": "Las notas dulces y cítricas de la naranja realzan el salmón y aportan frescura al bowl, acompañado de papas salteadas, doradas por fuera y suaves por dentro.",
+      "subtitle": "con papas salteadas o puré de yuca",
+      "tags": [
+        "Más vendido"
+      ],
+      "image": "/images/product-1.jpg",
+      "order": 1
+    },
+    {
+      "key": "Lomo Royal",
+      "name": "Lomo Royal",
+      "price": 572.03,
+      "available": 7,
+      "sides": true,
+      "fixedSide": "Papas salteadas",
+      "promoStock": false,
+      "description": "El relleno de ciruela con toque dulce y frutal. Ligeramente dorado y suaves por dentro. Se sirve con papas salteadas,",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/product-2.jpg",
+      "order": 2
+    },
+    {
+      "key": "Berenjena a la parmesana",
+      "name": "Berenjena a la parmesana",
+      "price": 406.77,
+      "available": 2,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/product-3.jpg",
+      "order": 3
+    },
+    {
+      "key": "Pizza de masa de pollo (alta en proteína, baja en carbohidratos)",
+      "name": "Pizza de masa de pollo",
+      "price": 470.33,
+      "available": 20,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [
+        "Más vendido"
+      ],
+      "image": "/images/product-4.jpg",
+      "order": 4
+    },
+    {
+      "key": "Ají relleno de res",
+      "name": "Ají relleno de res",
+      "price": 406.77,
+      "available": 8,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "Ají relleno de carne de res 100%, mozzarella gratinado y un toque de parmesano. Suavidad en el ají y complejidad en el relleno, sabroso y reconfortante",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/product-5.jpg",
+      "order": 5
+    },
+    {
+      "key": "Pollo al limón",
+      "name": "Pollo al limón",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "",
+      "variants": [
+        {
+          "id": "V-0abfbddc-59b2-4b7f-ba1b-9ee83c827c93-0",
+          "side": "Arroz blanco",
+          "available": 13
+        },
+        {
+          "id": "V-0abfbddc-59b2-4b7f-ba1b-9ee83c827c93-1",
+          "side": "Puré de batata",
+          "available": 2
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 6
+    },
+    {
+      "key": "Pechuga Parmesana",
+      "name": "Pechuga Parmesana",
+      "price": 444.91,
+      "sides": true,
+      "fixedSide": "",
+      "variants": [
+        {
+          "id": "V-be21c857-c7a2-4b06-bb99-26c2aa38a31b-0",
+          "side": "Arroz blanco",
+          "available": 1
+        },
+        {
+          "id": "V-be21c857-c7a2-4b06-bb99-26c2aa38a31b-1",
+          "side": "Puré de batata",
+          "available": 2
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/gallery-6.jpg",
+      "order": 7
+    },
+    {
+      "key": "Chili de res",
+      "name": "Chili de res",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "Arroz blanco",
+      "variants": [
+        {
+          "id": "V-70756a92-beeb-4156-a950-7a6cc0383b06-0",
+          "side": "Arroz blanco",
+          "available": 14
+        }
+      ],
+      "promoStock": false,
+      "description": "Carne res molida 100%, envuelta en una sabrosa salsa de textura espesa, con especias que resaltan su origen casero.",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/product-8.jpg",
+      "order": 8
+    },
+    {
+      "key": "Beef Stroganoff",
+      "name": "Beef Stroganoff",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "",
+      "variants": [
+        {
+          "id": "V-fe76217e-93e7-450f-beef-cac9616d431c-0",
+          "side": "Arroz blanco",
+          "available": 4
+        },
+        {
+          "id": "V-fe76217e-93e7-450f-beef-cac9616d431c-3",
+          "side": "Puré de yautia",
+          "available": 1
+        }
+      ],
+      "promoStock": false,
+      "description": "De inspiración rusa, este bowl combina tiernos trozos de res con una cremosa salsa de hongos. Las notas terrosas de los hongos realzan el sabor de la carne, mientras la salsa aporta profundidad a cada bocado.",
+      "subtitle": "",
+      "tags": [
+        "En tendencia"
+      ],
+      "image": "/images/product-9.jpg",
+      "order": 9
+    },
+    {
+      "key": "Brisket mechado",
+      "name": "Brisket mechado",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "",
+      "variants": [
+        {
+          "id": "V-5cdb5158-b800-4890-bc9e-a08c9de91270-0",
+          "side": "Arroz blanco",
+          "available": 8
+        },
+        {
+          "id": "V-5cdb5158-b800-4890-bc9e-a08c9de91270-1",
+          "side": "Puré de batata",
+          "available": 4
+        },
+        {
+          "id": "V-5cdb5158-b800-4890-bc9e-a08c9de91270-3",
+          "side": "Puré de yautia",
+          "available": 3
+        }
+      ],
+      "promoStock": false,
+      "description": "Suaves hebras de ropa vieja de res de res, con una textura que se deshace en cada bocado. La carne recoge los jugos de su preparación, que realzan su sabor profundo y le aportan ese toque casero.",
+      "subtitle": "",
+      "tags": [
+        "Más vendido"
+      ],
+      "image": "/images/product-10.jpg",
+      "order": 10
+    },
+    {
+      "key": "Ropa vieja de pollo (pechuga mechada)",
+      "name": "Ropa vieja de pollo",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "",
+      "variants": [
+        {
+          "id": "V-824341ca-ae46-4d0f-b898-600953b74d37-0",
+          "side": "Arroz blanco",
+          "available": 14
+        },
+        {
+          "id": "V-824341ca-ae46-4d0f-b898-600953b74d37-1",
+          "side": "Puré de batata",
+          "available": 8
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 11
+    },
+    {
+      "key": "Pollo Teriyaki",
+      "name": "Pollo Teriyaki",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "Arroz blanco",
+      "variants": [
+        {
+          "id": "V-c2f1a3db-3030-4022-8056-c5bde43aaade-0",
+          "side": "Arroz blanco",
+          "available": 1
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [
+        "Más vendido"
+      ],
+      "image": "/images/product-12.jpg",
+      "order": 12
+    },
+    {
+      "key": "Res estilo ragú",
+      "name": "Res estilo ragú",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "",
+      "variants": [
+        {
+          "id": "V-70a67aa4-4b6d-490a-a68d-8ec9c2fbed1b-0",
+          "side": "Arroz blanco",
+          "available": 4
+        },
+        {
+          "id": "V-70a67aa4-4b6d-490a-a68d-8ec9c2fbed1b-1",
+          "side": "Puré de batata",
+          "available": 1
+        },
+        {
+          "id": "V-70a67aa4-4b6d-490a-a68d-8ec9c2fbed1b-2",
+          "side": "Puré de yautia",
+          "available": 1
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/product-13.jpg",
+      "order": 13
+    },
+    {
+      "key": "Bistec encebollado",
+      "name": "Bistec encebollado",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "Arroz blanco",
+      "variants": [
+        {
+          "id": "V-e827412a-da5e-4bdf-9662-c5cba2ab602f-0",
+          "side": "Arroz blanco",
+          "available": 6
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [
+        "Más vendido"
+      ],
+      "image": "/images/product-14.jpg",
+      "order": 14
+    },
+    {
+      "key": "Albóndigas Auroras",
+      "name": "Albóndigas Auroras",
+      "price": 406.77,
+      "available": 7,
+      "sides": true,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "Albóndigas jugosas bañadas en una salsa aurora cremosa,con albahaca, un toque de parmesano y aceite de oliva",
+      "subtitle": "",
+      "tags": [
+        "En tendencia"
+      ],
+      "image": "/images/product-15.jpg",
+      "order": 15
+    },
+    {
+      "key": "Albóndigas Suecas",
+      "name": "Albóndigas Suecas",
+      "price": 406.77,
+      "available": 4,
+      "sides": true,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "Albóndigas jugosas, de textura suave y sazón delicado, bañadas en una salsa cremosa que realza el sabor de la carne. De inspiración sueca",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/product-16.jpg",
+      "order": 16
+    },
+    {
+      "key": "Hawaiian Pork",
+      "name": "Hawaiian Pork",
+      "price": 406.77,
+      "available": 4,
+      "sides": true,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/gallery-8.webp",
+      "order": 17
+    },
+    {
+      "key": "Pechuga a la plancha",
+      "name": "Pechuga a la plancha",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "Full vegetales",
+      "variants": [
+        {
+          "id": "V-9826f0a1-2fd7-4138-b011-2e68b64769d1-0",
+          "side": "Full vegetales",
+          "available": 9
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/product-18.jpg",
+      "order": 18
+    },
+    {
+      "key": "Arroz blanco 700 g",
+      "name": "Arroz blanco 700 g",
+      "price": 237.28,
+      "available": 4,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 19
+    },
+    {
+      "key": "Brisket Family Size",
+      "name": "Brisket Family Size",
+      "price": 1144.06,
+      "available": 2,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 20
+    },
+    {
+      "key": "Cheesy Fajitas Family Size",
+      "name": "Cheesy Fajitas Family Size",
+      "price": 1059.32,
+      "available": 3,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 21
+    },
+    {
+      "key": "Moro de guandules Family Size",
+      "name": "Moro de guandules Family Size",
+      "price": 322.03,
+      "available": 1,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 22
+    },
+    {
+      "key": "Pollo cremoso (strogonoff) Family Size",
+      "name": "Pollo cremoso (strogonoff) Family Size",
+      "price": 1059.32,
+      "available": 2,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 23
+    },
+    {
+      "key": "Res estilo ragú Family Size",
+      "name": "Res estilo ragú Family Size",
+      "price": 1144.06,
+      "available": 1,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 24
+    },
+    {
+      "key": "Tikka Masala Family Size",
+      "name": "Tikka Masala Family Size",
+      "price": 1059.32,
+      "available": 3,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 25
+    },
+    {
+      "key": "Ají relleno de pollo",
+      "name": "Ají relleno de pollo",
+      "price": 406.77,
+      "available": 11,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 26
+    },
+    {
+      "key": "Pollo Cremoso con Hongos Bowl",
+      "name": "Pollo Cremoso con Hongos Bowl",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "Puré de batata",
+      "variants": [
+        {
+          "id": "V-9704ac5b-e7ee-4d8a-a1f4-c64b7f146dab-1",
+          "side": "Puré de batata",
+          "available": 4
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/gallery-4.jpeg",
+      "order": 27
+    },
+    {
+      "key": "pasta Protéica Con pollo",
+      "name": "pasta Protéica Con pollo",
+      "price": 470.33,
+      "available": 12,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 28
+    },
+    {
+      "key": "Res puerro y jengibre Bowl",
+      "name": "Res puerro y jengibre Bowl",
+      "price": 406.77,
+      "sides": true,
+      "fixedSide": "Arroz blanco",
+      "variants": [
+        {
+          "id": "V-083eb557-7f58-4820-bd66-c6c3b66eb2f1-0",
+          "side": "Arroz blanco",
+          "available": 8
+        }
+      ],
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "/images/gallery-1.png",
+      "order": 29
+    },
+    {
+      "key": "ALTO EN PROTEINA Ají rellenos (RES)",
+      "name": "ALTO EN PROTEINA Ají rellenos (RES)",
+      "price": 470.33,
+      "available": 2,
+      "sides": false,
+      "fixedSide": "",
+      "promoStock": false,
+      "description": "",
+      "subtitle": "",
+      "tags": [],
+      "image": "",
+      "order": 30
+    }
+  ],
+  "groups": [
+    {
+      "id": "cat-5eb3p2",
+      "name": "Bowl Balanceados",
+      "items": [
+        {
+          "key": "Pollo a la mostaza",
+          "name": "Pollo a la mostaza",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "",
+          "variants": [
+            {
+              "id": "V-b9af563e-0e18-4632-b21a-8d1a32c1fef2-0",
+              "side": "Arroz blanco",
+              "available": 15
+            },
+            {
+              "id": "V-b9af563e-0e18-4632-b21a-8d1a32c1fef2-1",
+              "side": "Puré de batata",
+              "available": 5
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "/images/gallery-5.jpg",
+          "order": 0
+        },
+        {
+          "key": "Berenjena a la parmesana",
+          "name": "Berenjena a la parmesana",
+          "price": 406.77,
+          "available": 2,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "/api/public/menu-image?p=menu%2F1792514887500-16b39949.jpg",
+          "order": 3
+        },
+        {
+          "key": "Ají relleno de res",
+          "name": "Ají relleno de res",
+          "price": 406.77,
+          "available": 8,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "Ají relleno de carne de res 100%, mozzarella gratinado y un toque de parmesano. Suavidad en el ají y complejidad en el relleno, sabroso y reconfortante",
+          "subtitle": "",
+          "tags": [],
+          "image": "/api/public/menu-image?p=menu%2F1792514929758-023ddad4.jpg",
+          "order": 5
+        },
+        {
+          "key": "Pollo al limón",
+          "name": "Pollo al limón",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "",
+          "variants": [
+            {
+              "id": "V-0abfbddc-59b2-4b7f-ba1b-9ee83c827c93-0",
+              "side": "Arroz blanco",
+              "available": 13
+            },
+            {
+              "id": "V-0abfbddc-59b2-4b7f-ba1b-9ee83c827c93-1",
+              "side": "Puré de batata",
+              "available": 2
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 6
+        },
+        {
+          "key": "Chili de res",
+          "name": "Chili de res",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "Arroz blanco",
+          "variants": [
+            {
+              "id": "V-70756a92-beeb-4156-a950-7a6cc0383b06-0",
+              "side": "Arroz blanco",
+              "available": 14
+            }
+          ],
+          "promoStock": false,
+          "description": "Carne res molida 100%, envuelta en una sabrosa salsa de textura espesa, con especias que resaltan su origen casero.",
+          "subtitle": "",
+          "tags": [],
+          "image": "/api/public/menu-image?p=menu%2F1792515848668-1a4602eb.jpg",
+          "order": 8
+        },
+        {
+          "key": "Beef Stroganoff",
+          "name": "Beef Stroganoff",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "",
+          "variants": [
+            {
+              "id": "V-fe76217e-93e7-450f-beef-cac9616d431c-0",
+              "side": "Arroz blanco",
+              "available": 4
+            },
+            {
+              "id": "V-fe76217e-93e7-450f-beef-cac9616d431c-3",
+              "side": "Puré de yautia",
+              "available": 1
+            }
+          ],
+          "promoStock": false,
+          "description": "De inspiración rusa, este bowl combina tiernos trozos de res con una cremosa salsa de hongos. Las notas terrosas de los hongos realzan el sabor de la carne, mientras la salsa aporta profundidad a cada bocado.",
+          "subtitle": "",
+          "tags": [
+            "En tendencia"
+          ],
+          "image": "/api/public/menu-image?p=menu%2F1792517119920-8e6aafcc.jpg",
+          "order": 9
+        },
+        {
+          "key": "Brisket mechado",
+          "name": "Brisket mechado",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "",
+          "variants": [
+            {
+              "id": "V-5cdb5158-b800-4890-bc9e-a08c9de91270-0",
+              "side": "Arroz blanco",
+              "available": 8
+            },
+            {
+              "id": "V-5cdb5158-b800-4890-bc9e-a08c9de91270-1",
+              "side": "Puré de batata",
+              "available": 4
+            },
+            {
+              "id": "V-5cdb5158-b800-4890-bc9e-a08c9de91270-3",
+              "side": "Puré de yautia",
+              "available": 3
+            }
+          ],
+          "promoStock": false,
+          "description": "Suaves hebras de ropa vieja de res de res, con una textura que se deshace en cada bocado. La carne recoge los jugos de su preparación, que realzan su sabor profundo y le aportan ese toque casero.",
+          "subtitle": "",
+          "tags": [
+            "Más vendido"
+          ],
+          "image": "/api/public/menu-image?p=menu%2F1792517659064-927fda2e.jpg",
+          "order": 10
+        },
+        {
+          "key": "Ropa vieja de pollo (pechuga mechada)",
+          "name": "Ropa vieja de pollo",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "",
+          "variants": [
+            {
+              "id": "V-824341ca-ae46-4d0f-b898-600953b74d37-0",
+              "side": "Arroz blanco",
+              "available": 14
+            },
+            {
+              "id": "V-824341ca-ae46-4d0f-b898-600953b74d37-1",
+              "side": "Puré de batata",
+              "available": 8
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 11
+        },
+        {
+          "key": "Pollo Teriyaki",
+          "name": "Pollo Teriyaki",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "Arroz blanco",
+          "variants": [
+            {
+              "id": "V-c2f1a3db-3030-4022-8056-c5bde43aaade-0",
+              "side": "Arroz blanco",
+              "available": 1
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [
+            "Más vendido"
+          ],
+          "image": "/api/public/menu-image?p=menu%2F1792519149720-95d1ead4.jpg",
+          "order": 12
+        },
+        {
+          "key": "Res estilo ragú",
+          "name": "Res estilo ragú",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "",
+          "variants": [
+            {
+              "id": "V-70a67aa4-4b6d-490a-a68d-8ec9c2fbed1b-0",
+              "side": "Arroz blanco",
+              "available": 4
+            },
+            {
+              "id": "V-70a67aa4-4b6d-490a-a68d-8ec9c2fbed1b-1",
+              "side": "Puré de batata",
+              "available": 1
+            },
+            {
+              "id": "V-70a67aa4-4b6d-490a-a68d-8ec9c2fbed1b-2",
+              "side": "Puré de yautia",
+              "available": 1
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "/api/public/menu-image?p=menu%2F1792541946996-631edc01.jpg",
+          "order": 13
+        },
+        {
+          "key": "Bistec encebollado",
+          "name": "Bistec encebollado",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "Arroz blanco",
+          "variants": [
+            {
+              "id": "V-e827412a-da5e-4bdf-9662-c5cba2ab602f-0",
+              "side": "Arroz blanco",
+              "available": 6
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [
+            "Más vendido"
+          ],
+          "image": "/api/public/menu-image?p=menu%2F1792519050358-7ec73a3d.jpg",
+          "order": 14
+        },
+        {
+          "key": "Albóndigas Auroras",
+          "name": "Albóndigas Auroras",
+          "price": 406.77,
+          "available": 7,
+          "sides": true,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "Albóndigas jugosas bañadas en una salsa aurora cremosa,con albahaca, un toque de parmesano y aceite de oliva",
+          "subtitle": "",
+          "tags": [
+            "En tendencia"
+          ],
+          "image": "/api/public/menu-image?p=menu%2F1792518443316-b37377f7.jpg",
+          "order": 15
+        },
+        {
+          "key": "Albóndigas Suecas",
+          "name": "Albóndigas Suecas",
+          "price": 406.77,
+          "available": 4,
+          "sides": true,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "Albóndigas jugosas, de textura suave y sazón delicado, bañadas en una salsa cremosa que realza el sabor de la carne. De inspiración sueca",
+          "subtitle": "",
+          "tags": [],
+          "image": "/api/public/menu-image?p=menu%2F1792518354427-d148a014.jpg",
+          "order": 16
+        },
+        {
+          "key": "Hawaiian Pork",
+          "name": "Hawaiian Pork",
+          "price": 406.77,
+          "available": 4,
+          "sides": true,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "/images/gallery-8.webp",
+          "order": 17
+        },
+        {
+          "key": "Pechuga a la plancha",
+          "name": "Pechuga a la plancha",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "Full vegetales",
+          "variants": [
+            {
+              "id": "V-9826f0a1-2fd7-4138-b011-2e68b64769d1-0",
+              "side": "Full vegetales",
+              "available": 9
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "/api/public/menu-image?p=menu%2F1792516740251-5c298f8c.jpg",
+          "order": 18
+        },
+        {
+          "key": "Ají relleno de pollo",
+          "name": "Ají relleno de pollo",
+          "price": 406.77,
+          "available": 11,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 26
+        }
+      ]
+    },
+    {
+      "id": "cat-wd95nz",
+      "name": "Gourmet",
+      "items": [
+        {
+          "key": "Orange Citrus Salmon",
+          "name": "Orange Citrus Salmon",
+          "price": 699.15,
+          "sides": true,
+          "fixedSide": "Puré de yuca",
+          "variants": [
+            {
+              "id": "V-94d6fa9f-f396-4d83-b36c-4d626186c9d5-1",
+              "side": "Puré de yuca",
+              "available": 3
+            }
+          ],
+          "promoStock": false,
+          "description": "Las notas dulces y cítricas de la naranja realzan el salmón y aportan frescura al bowl, acompañado de papas salteadas, doradas por fuera y suaves por dentro.",
+          "subtitle": "con papas salteadas o puré de yuca",
+          "tags": [
+            "Más vendido"
+          ],
+          "image": "/api/public/menu-image?p=menu%2F1792489771086-5a2fa9b3.jpg",
+          "order": 1
+        },
+        {
+          "key": "Lomo Royal",
+          "name": "Lomo Royal",
+          "price": 572.03,
+          "available": 7,
+          "sides": true,
+          "fixedSide": "Papas salteadas",
+          "promoStock": false,
+          "description": "El relleno de ciruela con toque dulce y frutal. Ligeramente dorado y suaves por dentro. Se sirve con papas salteadas,",
+          "subtitle": "",
+          "tags": [],
+          "image": "/api/public/menu-image?p=menu%2F1792491605598-1d90808b.jpg",
+          "order": 2
+        },
+        {
+          "key": "Pechuga Parmesana",
+          "name": "Pechuga Parmesana",
+          "price": 444.91,
+          "sides": true,
+          "fixedSide": "",
+          "variants": [
+            {
+              "id": "V-be21c857-c7a2-4b06-bb99-26c2aa38a31b-0",
+              "side": "Arroz blanco",
+              "available": 1
+            },
+            {
+              "id": "V-be21c857-c7a2-4b06-bb99-26c2aa38a31b-1",
+              "side": "Puré de batata",
+              "available": 2
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "/images/gallery-6.jpg",
+          "order": 7
+        },
+        {
+          "key": "Pollo Cremoso con Hongos Bowl",
+          "name": "Pollo Cremoso con Hongos Bowl",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "Puré de batata",
+          "variants": [
+            {
+              "id": "V-9704ac5b-e7ee-4d8a-a1f4-c64b7f146dab-1",
+              "side": "Puré de batata",
+              "available": 4
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "/images/gallery-4.jpeg",
+          "order": 27
+        },
+        {
+          "key": "Res puerro y jengibre Bowl",
+          "name": "Res puerro y jengibre Bowl",
+          "price": 406.77,
+          "sides": true,
+          "fixedSide": "Arroz blanco",
+          "variants": [
+            {
+              "id": "V-083eb557-7f58-4820-bd66-c6c3b66eb2f1-0",
+              "side": "Arroz blanco",
+              "available": 8
+            }
+          ],
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "/images/gallery-1.png",
+          "order": 29
+        }
+      ]
+    },
+    {
+      "id": "cat-a18he3",
+      "name": "Altos En proteína",
+      "items": [
+        {
+          "key": "Pizza de masa de pollo (alta en proteína, baja en carbohidratos)",
+          "name": "Pizza de masa de pollo",
+          "price": 470.33,
+          "available": 20,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [
+            "Más vendido"
+          ],
+          "image": "/api/public/menu-image?p=menu%2F1792514918488-79f1e0e0.jpg",
+          "order": 4
+        },
+        {
+          "key": "pasta Protéica Con pollo",
+          "name": "pasta Protéica Con pollo",
+          "price": 470.33,
+          "available": 12,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 28
+        },
+        {
+          "key": "ALTO EN PROTEINA Ají rellenos (RES)",
+          "name": "ALTO EN PROTEINA Ají rellenos (RES)",
+          "price": 470.33,
+          "available": 2,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 30
+        }
+      ]
+    },
+    {
+      "id": "cat-25gmyx",
+      "name": "FAMILY SIZE (FAMILIARES)",
+      "items": [
+        {
+          "key": "Arroz blanco 700 g",
+          "name": "Arroz blanco 700 g",
+          "price": 237.28,
+          "available": 4,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 19
+        },
+        {
+          "key": "Brisket Family Size",
+          "name": "Brisket Family Size",
+          "price": 1144.06,
+          "available": 2,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 20
+        },
+        {
+          "key": "Cheesy Fajitas Family Size",
+          "name": "Cheesy Fajitas Family Size",
+          "price": 1059.32,
+          "available": 3,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 21
+        },
+        {
+          "key": "Moro de guandules Family Size",
+          "name": "Moro de guandules Family Size",
+          "price": 322.03,
+          "available": 1,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 22
+        },
+        {
+          "key": "Pollo cremoso (strogonoff) Family Size",
+          "name": "Pollo cremoso (strogonoff) Family Size",
+          "price": 1059.32,
+          "available": 2,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 23
+        },
+        {
+          "key": "Res estilo ragú Family Size",
+          "name": "Res estilo ragú Family Size",
+          "price": 1144.06,
+          "available": 1,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 24
+        },
+        {
+          "key": "Tikka Masala Family Size",
+          "name": "Tikka Masala Family Size",
+          "price": 1059.32,
+          "available": 3,
+          "sides": false,
+          "fixedSide": "",
+          "promoStock": false,
+          "description": "",
+          "subtitle": "",
+          "tags": [],
+          "image": "",
+          "order": 25
+        }
+      ]
+    }
+  ],
+  "sides": [
+    "Arroz blanco",
+    "Puré de batata",
+    "Papas salteadas",
+    "Full vegetales"
+  ],
+  "extras": [],
+  "shipping": 250,
+  "lowStockNotice": false,
+  "discountRate": 0,
+  "minDishes": 5,
+  "link": {
+    "id": "organico",
+    "channel": "organico",
+    "whatsapp": "18092686629",
+    "promo": false
+  },
+  "linkMissing": false,
+  "currency": "RD$",
+  "combos": {
+    "favorites": [
+      "Brisket mechado",
+      "Pollo Teriyaki",
+      "Bistec encebollado",
+      "Beef Stroganoff",
+      "Chili de res",
+      "Orange Citrus Salmon",
+      "Res estilo ragú",
+      "Pollo al limón",
+      "Pechuga a la plancha",
+      "Berenjena a la parmesana",
+      "Pollo Cremoso con Hongos Bowl",
+      "Albóndigas Auroras",
+      "Pechuga Parmesana",
+      "Pollo a la mostaza",
+      "Albóndigas Suecas",
+      "Pizza de masa de pollo",
+      "Ají relleno de res",
+      "pasta Protéica Con pollo",
+      "Res puerro y jengibre Bowl",
+      "Ropa vieja de pollo",
+      "Hawaiian Pork",
+      "Lomo Royal",
+      "Ají relleno de pollo",
+      "ALTO EN PROTEINA Ají rellenos (RES)",
+      "Moro de guandules Family Size",
+      "Arroz blanco 700 g",
+      "Res estilo ragú Family Size",
+      "Tikka Masala Family Size",
+      "Brisket Family Size",
+      "Pollo cremoso (strogonoff) Family Size",
+      "Cheesy Fajitas Family Size"
+    ],
+    "top": [
+      "Brisket mechado",
+      "Beef Stroganoff",
+      "Pollo Teriyaki",
+      "Bistec encebollado",
+      "Chili de res",
+      "Pollo al limón",
+      "Orange Citrus Salmon",
+      "Res estilo ragú",
+      "Pechuga a la plancha",
+      "Pechuga Parmesana",
+      "Pollo Cremoso con Hongos Bowl",
+      "Berenjena a la parmesana",
+      "Albóndigas Auroras",
+      "Pollo a la mostaza",
+      "Albóndigas Suecas",
+      "Res puerro y jengibre Bowl",
+      "Ají relleno de res",
+      "Pizza de masa de pollo",
+      "pasta Protéica Con pollo",
+      "Hawaiian Pork",
+      "Lomo Royal",
+      "Ropa vieja de pollo",
+      "Ají relleno de pollo",
+      "ALTO EN PROTEINA Ají rellenos (RES)",
+      "Arroz blanco 700 g",
+      "Brisket Family Size",
+      "Moro de guandules Family Size",
+      "Tikka Masala Family Size",
+      "Res estilo ragú Family Size",
+      "Pollo cremoso (strogonoff) Family Size",
+      "Cheesy Fajitas Family Size"
+    ],
+    "fresh": [
+      "Cheesy Fajitas Family Size",
+      "Pollo cremoso (strogonoff) Family Size",
+      "Res estilo ragú Family Size",
+      "Arroz blanco 700 g",
+      "Brisket Family Size",
+      "Moro de guandules Family Size",
+      "Tikka Masala Family Size",
+      "ALTO EN PROTEINA Ají rellenos (RES)",
+      "Ají relleno de pollo",
+      "Ropa vieja de pollo",
+      "Lomo Royal",
+      "Hawaiian Pork",
+      "pasta Protéica Con pollo",
+      "Pizza de masa de pollo",
+      "Ají relleno de res",
+      "Res puerro y jengibre Bowl",
+      "Albóndigas Suecas",
+      "Pollo a la mostaza",
+      "Albóndigas Auroras",
+      "Berenjena a la parmesana",
+      "Pechuga Parmesana",
+      "Pollo Cremoso con Hongos Bowl",
+      "Pechuga a la plancha",
+      "Res estilo ragú",
+      "Orange Citrus Salmon",
+      "Pollo al limón",
+      "Chili de res",
+      "Beef Stroganoff",
+      "Brisket mechado",
+      "Pollo Teriyaki",
+      "Bistec encebollado"
+    ],
+    "sides": {
+      "chili de res": [
+        "Arroz blanco",
+        "Puré de batata",
+        "P.D.B.",
+        "Papas salteadas",
+        "Guarnición por confirmar",
+        "Puré de yautia"
+      ],
+      "beef stroganoff": [
+        "Arroz blanco",
+        "Puré de yautia",
+        "Puré de batata",
+        "Puré de yuca"
+      ],
+      "pollo al limon": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Puré de yautia",
+        "Papas salteadas",
+        "Full vegetales"
+      ],
+      "orange citrus salmon": [
+        "Papas salteadas",
+        "Puré de yuca",
+        "Puré de batata"
+      ],
+      "res estilo ragu": [
+        "Arroz blanco",
+        "Puré de yautia",
+        "Puré de batata",
+        "Papas salteadas",
+        "Full vegetales"
+      ],
+      "pollo teriyaki": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Papas salteadas",
+        "Full vegetales"
+      ],
+      "bistec encebollado": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Papas salteadas",
+        "Full vegetales"
+      ],
+      "brisket mechado": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Puré de yautia",
+        "Full vegetales",
+        "Puré de yuca"
+      ],
+      "albondigas auroras": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Papas salteadas",
+        "Guarnición por confirmar",
+        "Puré de yautia",
+        "Full vegetales"
+      ],
+      "ropa vieja de pollo": [
+        "Puré de batata",
+        "Guarnición por confirmar",
+        "Arroz blanco",
+        "Puré de yautia"
+      ],
+      "pechuga a la plancha": [
+        "Full vegetales",
+        "Puré de batata",
+        "Arroz blanco",
+        "Puré de yautia",
+        "Puré de yuca",
+        "Papas salteadas"
+      ],
+      "pechuga parmesana": [
+        "Puré de batata",
+        "Arroz blanco",
+        "Puré de yautia",
+        "Papas salteadas"
+      ],
+      "cheesy fajitas": [
+        "Puré de batata",
+        "Full vegetales",
+        "Arroz blanco",
+        "Puré de yuca",
+        "Puré de yautia",
+        "Papas salteadas"
+      ],
+      "pollo a la mostaza": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Papas salteadas",
+        "Full vegetales",
+        "Puré de yuca"
+      ],
+      "pollo cremoso con hongos bowl": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Puré de yautia",
+        "Papas salteadas"
+      ],
+      "albondigas suecas": [
+        "Puré de batata",
+        "Arroz blanco",
+        "Papas salteadas",
+        "Full vegetales"
+      ],
+      "res puerro y jengibre bowl": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Full vegetales",
+        "Puré de yautia",
+        "Puré de yuca",
+        "Papas salteadas"
+      ],
+      "tikka masala": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Puré de yuca",
+        "Full vegetales"
+      ],
+      "ropa vieja de pollo (pechuga mechada)": [
+        "Puré de batata",
+        "Arroz blanco",
+        "Full vegetales",
+        "Papas salteadas",
+        "Puré de yautia"
+      ],
+      "pollo chipotle bowl": [
+        "Arroz blanco",
+        "Papas salteadas",
+        "Full vegetales",
+        "Puré de batata",
+        "Puré de yautia"
+      ],
+      "lomo royal": [
+        "Papas salteadas"
+      ],
+      "sancocho + arroz blanco": [
+        "Arroz blanco"
+      ],
+      "hawaiian pork": [
+        "Arroz blanco",
+        "Papas salteadas",
+        "Puré de batata",
+        "Full vegetales"
+      ],
+      "pollo a la naranja": [
+        "Arroz blanco",
+        "Puré de batata",
+        "Papas salteadas",
+        "Full vegetales",
+        "Puré de yautia"
+      ],
+      "berenjena a la parmesana": [
+        "Full vegetales",
+        "Papas salteadas",
+        "Quinoa"
+      ],
+      "alto en proteina brisket mechado": [
+        "Arroz blanco",
+        "Puré de batata"
+      ],
+      "pizza de masa de pollo (alta en proteina, baja en carbohidratos)": [
+        "Arroz blanco"
+      ],
+      "alto en proteina bistec encebollado": [
+        "Arroz blanco"
+      ],
+      "alto en proteina chili de res": [
+        "Arroz blanco"
+      ],
+      "pollo teriyaki family size": [
+        "Arroz blanco"
+      ],
+      "pollo cremoso (strogonoff) family size": [
+        "Arroz blanco"
+      ],
+      "tikka masala family size": [
+        "Arroz blanco"
+      ],
+      "res estilo ragu family size": [
+        "Moro de guandules"
+      ],
+      "brisket family size": [
+        "Moro de guandules"
+      ]
+    }
+  },
+  "properties": {
+    "catalog": [
+      {
+        "id": "low-carb",
+        "name": "Bajo en carbohidratos",
+        "category": "nutrition",
+        "conflicts": []
+      },
+      {
+        "id": "lactose-free",
+        "name": "Libre de lactosa",
+        "category": "restriction",
+        "conflicts": [
+          "contains-lactose"
+        ]
+      },
+      {
+        "id": "soy-free",
+        "name": "Sin soya",
+        "category": "restriction",
+        "conflicts": [
+          "contains-soy"
+        ]
+      },
+      {
+        "id": "contains-lactose",
+        "name": "Contiene lactosa",
+        "category": "content",
+        "conflicts": [
+          "lactose-free"
+        ]
+      },
+      {
+        "id": "contains-soy",
+        "name": "Contiene soya",
+        "category": "content",
+        "conflicts": [
+          "soy-free"
+        ]
+      },
+      {
+        "id": "beef",
+        "name": "Res",
+        "category": "protein",
+        "conflicts": []
+      },
+      {
+        "id": "chicken",
+        "name": "Pollo",
+        "category": "protein",
+        "conflicts": []
+      },
+      {
+        "id": "pork",
+        "name": "Cerdo",
+        "category": "protein",
+        "conflicts": []
+      }
+    ],
+    "dishes": {},
+    "sides": {}
+  }
+}
